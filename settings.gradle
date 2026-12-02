@@ -1,5 +1,8 @@
-include ':app-api',':common'
+rootProject.name = 'biztalk-system'
 
-project(':app-api').projectDir = new File('app-api')
-project(':common').projectDir = new File('common')
-
+include 'biztalk-core'
+include 'biztalk-api'
+include 'biztalk-engine'
+include 'biztalk-webhook'
+include 'biztalk-retry'
+include 'biztalk-mockserver'

@@ -1,0 +1,18 @@
+server:
+  port: 8085
+
+spring:
+  application:
+    name: biztalk-mockserver
+  main:
+    banner-mode: off
+
+logging:
+  level:
+    com.biztalk.mockserver: debug
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus,metrics
